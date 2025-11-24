@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Bootstrap Lengkap</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+
+    <h1 class="text-center text-primary">Belajar Bootstrap Dari Dasar</h1>
+
+    <!-- 3. TYPOGRAPHY -->
+    <div class="container mt-5">
+        <h2>1. Typography</h2>
+        <h1>Heading H1</h1>
+        <h2>Heading H2</h2>
+        <h3>Heading H3</h3>
+        <p>Ini adalah teks paragraf biasa.</p>
+        <p class="lead">Ini adalah lead text.</p>
+        <p class="fw-bold">Teks bold</p>
+        <p class="fw-light">Teks light</p>
+        <p class="text-center">Teks rata tengah</p>
+    </div>
+
+    <!-- 4. BREAKPOINT -->
+    <div class="container mt-5">
+        <h2>2. Breakpoint</h2>
+        <p class="text-start text-md-center text-lg-end bg-light p-2">
+            Teks berubah posisi sesuai ukuran layar
+        </p>
+    </div>
+
+    <!-- 5. BACKGROUND -->
+    <div class="container mt-5">
+        <h2>3. Background</h2>
+        <div class="p-2 mb-2 bg-primary text-white">bg-primary</div>
+        <div class="p-2 mb-2 bg-success text-white">bg-success</div>
+        <div class="p-2 mb-2 bg-warning text-dark">bg-warning</div>
+        <div class="p-2 mb-2 bg-dark text-white">bg-dark</div>
+    </div>
+
+    <!-- 6. TEXT COLOR -->
+    <div class="container mt-5">
+        <h2>4. Text Color</h2>
+        <p class="text-primary">text-primary</p>
+        <p class="text-danger">text-danger</p>
+        <p class="text-success">text-success</p>
+        <p class="text-muted">text-muted</p>
+        <p class="text-white bg-dark p-2">text-white</p>
+    </div>
+
+    <!-- 7. TEXT UTILITIES -->
+    <div class="container mt-5">
+        <h2>5. Text Utilities</h2>
+        <p class="text-uppercase">uppercase</p>
+        <p class="text-lowercase">LOWERCASE</p>
+        <p class="text-capitalize">capitalize each word</p>
+        <p class="text-nowrap bg-light">Teks ini tidak akan terpotong saat panjang</p>
+    </div>
+
+    <!-- 8. SPACING -->
+    <div class="container mt-5">
+        <h2>6. Spacing</h2>
+        <div class="bg-primary p-3 mb-3 text-white">padding (p-3)</div>
+        <div class="bg-success mt-4 p-2 text-white">margin top (mt-4)</div>
+    </div>
+
+    <!-- 9. BORDER -->
+    <div class="container mt-5">
+        <h2>7. Border</h2>
+        <div class="border p-3 mb-3">Border biasa</div>
+        <div class="border border-primary p-3 mb-3">Border biru</div>
+        <div class="border border-danger rounded p-3">Rounded border merah</div>
+    </div>
+
+    <!-- 10. SIZING -->
+    <div class="container mt-5">
+        <h2>8. Sizing</h2>
+        <div class="bg-warning p-2 w-50">Lebar 50%</div>
+    </div>
+
+    <!-- 11. SHADOW -->
+    <div class="container mt-5">
+        <h2>9. Shadow</h2>
+        <div class="shadow p-3 mb-3 bg-light">Shadow default</div>
+        <div class="shadow-lg p-3 bg-light">Shadow besar</div>
+    </div>
+
+    <!-- 12. VISIBILITY -->
+    <div class="container mt-5">
+        <h2>10. Visibility</h2>
+        <p class="visible">Ini terlihat</p>
+        <p class="invisible">Ini tidak terlihat</p>
+    </div>
+
+    <!-- 13. OPACITY -->
+    <div class="container mt-5">
+        <h2>11. Opacity</h2>
+        <div class="bg-danger opacity-50 p-2 text-white">opacity 50%</div>
+    </div>
+
+    <!-- 14. LINK -->
+    <div class="container mt-5">
+        <h2>12. Link</h2>
+        <a href="#" class="link-primary">Link Primary</a>
+    </div>
+
+    <!-- 15. DISPLAY -->
+    <div class="container mt-5">
+        <h2>13. Display</h2>
+        <span class="d-block bg-info text-white p-1">Ini display block</span>
+        <span class="d-inline bg-warning p-1">Ini inline</span>
+    </div>
+
+    <!-- 16. OVERFLOW -->
+    <div class="container mt-5">
+        <h2>14. Overflow</h2>
+        <div class="overflow-auto bg-light" style="max-height:60px;">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque...
+        </div>
+    </div>
+
+    <!-- 17. POSITION -->
+    <div class="container mt-5">
+        <h2>15. Position</h2>
+        <div class="position-relative bg-light p-4" style="height:100px;">
+            <div class="position-absolute top-0 end-0 bg-danger text-white p-2">
+                Absolute
+            </div>
+        </div>
+    </div>
+
+    <!-- 18. QUICK POSITION -->
+    <div class="container mt-5">
+        <h2>16. Quick Position</h2>
+        <div class="position-relative bg-info p-3" style="height:100px;">
+            <div class="position-absolute top-0 start-0 bg-dark text-white p-1">top-0 start-0</div>
+        </div>
+    </div>
+
+    <!-- 19. VERTICAL ALIGN -->
+    <div class="container mt-5">
+        <h2>17. Vertical Alignment</h2>
+        <table class="table">
+            <tr>
+                <td class="align-middle">Vertical Middle</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- 20. Z-INDEX -->
+    <div class="container mt-5">
+        <h2>18. Z-Index</h2>
+        <div class="position-relative bg-warning p-3">
+            <div class="position-absolute bg-danger text-white p-2 z-1">Z Index 1</div>
+        </div>
+    </div>
+
+    <!-- 21. INTERACTION -->
+    <div class="container mt-5">
+        <h2>19. Interaction</h2>
+        <button class="btn btn-secondary user-select-none">Tidak bisa di-select</button>
+    </div>
+
+    <!-- 22. IMAGE -->
+    <div class="container mt-5">
+        <h2>20. Image</h2>
+        <img src="https://via.placeholder.com/200" class="img-fluid" alt="Example">
+    </div>
+
+    <!-- 23. FIGURE -->
+    <div class="container mt-5">
+        <h2>21. Figure</h2>
+        <figure class="figure">
+            <img src="https://via.placeholder.com/200" class="figure-img img-fluid rounded">
+            <figcaption class="figure-caption">Contoh Figure.</figcaption>
+        </figure>
+    </div>
+
+    <!-- 24. OBJECT FIT -->
+    <div class="container mt-5">
+        <h2>22. Object Fit</h2>
+        <img src="https://via.placeholder.com/300x200" class="object-fit-cover w-25 h-25">
+    </div>
+
+    <!-- 25. TABLE -->
+    <div class="container mt-5">
+        <h2>23. Table</h2>
+        <table class="table table-striped table-bordered">
+            <tr><th>No</th><th>Nama</th></tr>
+            <tr><td>1</td><td>Piya</td></tr>
+            <tr><td>2</td><td>Piti</td></tr>
+        </table>
+    </div>
+
+    <!-- 26. ICON -->
+    <div class="container mt-5">
+        <h2>24. Icon (Bootstrap Icons)</h2>
+        <p>Untuk icon, kamu harus memuat Bootstrap Icons CDN.</p>
+    </div>
+
+    <!-- 27. DARK / LIGHT MODE -->
+    <div class="container mt-5" data-bs-theme="dark">
+        <h2>25. Color Mode</h2>
+        <div class="bg-dark text-white p-2">Ini tema dark</div>
+    </div>
+
+    <br><br>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
